@@ -1,0 +1,25 @@
+body {
+    font-family: Arial,  sans-serif; /* Семейство шрифтов */
+    font-size: 11px; /* Размер основного шрифта в <p></p>  */
+    background-color: #646464; /* Цвет фона веб-страницы */
+    color: #2700b3; /* Цвет основного текста */ 
+}
+h1 {
+    color: #00627a; /* Цвет заголовка */
+    font-size: 40px; /* Размер шрифта в пунктах */
+    font-family: Georgia, serif; /* Семейство шрифтов */
+
+}
+
+h1 {
+  animation: color-change 3s infinite;
+}
+
+@keyframes color-change {
+  0%   { color: rgb(11, 1, 109); }
+  50%  { color: rgb(0, 0, 0); }
+  100% { color: rgb(0, 0, 105); }
+
+}
+
+ 
